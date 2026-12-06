@@ -1,0 +1,252 @@
+{
+  "main": {
+    "id": "e0cfffa57a365e8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "766c86f6f47b0ac4",
+        "type": "tabs",
+        "dimension": 75.79617834394905,
+        "children": [
+          {
+            "id": "c046e75c8e01539d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "كشكول/2026-12-02.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-12-02"
+            }
+          },
+          {
+            "id": "29a4253740ef1d64",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      },
+      {
+        "id": "a93d653875199233",
+        "type": "tabs",
+        "dimension": 24.203821656050955,
+        "children": [
+          {
+            "id": "c785ba99ff8693b7",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "كشكول/2026-12-02.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "41e649062e0bfa2c",
+    "type": "split",
+    "children": [
+      {
+        "id": "eca006bb4a67cc9b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ef2de5a8f8f2da33",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "48aada5449bcd2c9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5ca2de4fd5d07f1f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1c5a045887be090e",
+    "type": "split",
+    "children": [
+      {
+        "id": "b11ae86d74fe13bd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7891cb4eb99448c2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Discovery/DISC-001-notes.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "8f9b6fe4ab34e31f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Discovery/DISC-001-notes.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "bd6dc2479274aa1c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "21e1ae0b142fd846",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b388c56add68135c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Discovery/DISC-001-notes.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "c046e75c8e01539d",
+  "lastOpenFiles": [
+    "كشكول/sed4h0SjR",
+    "كشكول/sedALSb7W",
+    "كشكول/sedsNYou0",
+    "كشكول/sedLr9yNu",
+    "كشكول/sedr0M7Kq",
+    "كشكول/sedCNhHLQ",
+    "كشكول/sedIdg6d9",
+    "كشكول/sedj37Cut",
+    "docker-compose.yml",
+    "New Text Document.txt",
+    "كشكول/sedKcTAtE",
+    "كشكول/2026-12-06.md",
+    "Planning/BACKLOG.md",
+    "Discovery/DISC-003-agenda.md",
+    "Discovery/DISC-001-notes.md",
+    "Discovery/DISC-002-agenda.md",
+    "Planning/TECH-ROADMAP.md",
+    "Planning/EPICS.md",
+    "كشكول/الفهرس.md",
+    "كشكول/2026-12-02.md",
+    "Requirements/REQ-001-requirements.md",
+    "Discovery/DISC-003-notes.md",
+    "PROGRESS.md",
+    "Discovery/DISC-002-notes.md",
+    "Untitled.md"
+  ]
+}

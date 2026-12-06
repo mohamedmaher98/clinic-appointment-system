@@ -1,0 +1,9 @@
+services:
+ db:
+  image: postgres
+  container_name: clinic-db
+  environment:
+   POSTGRES_PASSWORD: clinic123
+  ports:
+   - 5432:5432
+    

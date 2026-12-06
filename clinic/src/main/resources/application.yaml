@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: clinic
+  datasource:
+   username: postgres
+   password: clinic123
+   url: jdbc:postgresql://localhost:5432/postgres
+

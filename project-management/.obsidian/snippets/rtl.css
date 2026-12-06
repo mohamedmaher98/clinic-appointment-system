@@ -1,0 +1,114 @@
+/* ===== Clinic vault: RTL + colors ===== */
+
+/* --- palette --- */
+body {
+  --c-title: #4f8cff;
+  --c-section: #1fb5a3;
+  --c-sub: #f2a33a;
+  --c-th-bg: rgba(79, 140, 255, 0.16);
+  --c-th-fg: #4f8cff;
+  --c-row-alt: rgba(127, 127, 127, 0.06);
+  --c-code-bg: rgba(127, 127, 127, 0.16);
+}
+body.theme-light {
+  --c-title: #1f5fd6;
+  --c-section: #0d8a7b;
+  --c-sub: #c76d00;
+  --c-th-bg: rgba(31, 95, 214, 0.10);
+  --c-th-fg: #1f5fd6;
+}
+
+/* --- direction --- */
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-content {
+  direction: rtl;
+  text-align: right;
+}
+
+.markdown-preview-view h1,
+.markdown-preview-view h2,
+.markdown-preview-view h3,
+.markdown-preview-view h4,
+.markdown-preview-view p,
+.markdown-preview-view li,
+.markdown-preview-view blockquote,
+.markdown-preview-view .callout-title-inner,
+.markdown-preview-view .callout-content {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+
+/* code stays left-to-right */
+.markdown-preview-view pre,
+.markdown-preview-view pre code,
+.cm-s-obsidian .HyperMD-codeblock {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: normal;
+}
+
+/* --- headings --- */
+.markdown-preview-view h1 {
+  color: var(--c-title);
+  border-bottom: 2px solid var(--c-title);
+  padding-bottom: 0.2em;
+}
+.markdown-preview-view h2 {
+  color: var(--c-section);
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 0.15em;
+  margin-top: 1.6em;
+}
+.markdown-preview-view h3 {
+  color: var(--c-sub);
+}
+
+/* --- tables --- */
+.markdown-preview-view table {
+  direction: rtl;
+  width: 100%;
+  border-collapse: collapse;
+}
+.markdown-preview-view th {
+  background: var(--c-th-bg);
+  color: var(--c-th-fg);
+  text-align: start;
+  unicode-bidi: plaintext;
+}
+.markdown-preview-view td {
+  unicode-bidi: plaintext;
+  text-align: start;
+}
+.markdown-preview-view tr:nth-child(even) td {
+  background: var(--c-row-alt);
+}
+
+/* --- inline code --- */
+.markdown-preview-view code {
+  background: var(--c-code-bg);
+  border-radius: 4px;
+  padding: 0 4px;
+  unicode-bidi: isolate;
+  direction: ltr;
+}
+.markdown-preview-view pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* --- opt-out: add `cssclasses: ltr` to a note's frontmatter to keep it left-to-right --- */
+.markdown-preview-view.ltr,
+.markdown-source-view.ltr .cm-content {
+  direction: ltr;
+  text-align: left;
+}
+.markdown-preview-view.ltr h1,
+.markdown-preview-view.ltr h2,
+.markdown-preview-view.ltr h3,
+.markdown-preview-view.ltr p,
+.markdown-preview-view.ltr li {
+  unicode-bidi: normal;
+}
+.markdown-preview-view.ltr table {
+  direction: ltr;
+}
